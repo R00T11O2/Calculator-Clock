@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock or Calculator</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script type="text/javascript" src="js/script.js"></script>
+</head>
+
+<body>
+    <section class="grid-container">
+
+        <div class="c1">
+            <!-- 📅 Formatted full date -->
+            <div class="calendar-date" id="calendar-date"></div>
+
+            <!-- 📅 Weekly calendar -->
+            <div class="week-calendar">
+                <div class="day" id="day-0">Sun</div>
+                <div class="day" id="day-1">Mon</div>
+                <div class="day" id="day-2">Tue</div>
+                <div class="day" id="day-3">Wed</div>
+                <div class="day" id="day-4">Thu</div>
+                <div class="day" id="day-5">Fri</div>
+                <div class="day" id="day-6">Sat</div>
+            </div>
+            <div id="time" class="container">
+                <div class="circle" style="--color: #ff2972">
+                    <div class="dots h_dot"></div>
+                    <svg>
+                        <circle cx="70" cy="70" r="70"></circle>
+                        <circle cx="70" cy="70" r="70" id="hh"></circle>
+                    </svg>
+                    <div id="hours">00</div>
+                </div>
+                <div class="circle" style="--color: #fee800">
+                    <div class="dots m_dot"></div>
+                    <svg>
+                        <circle cx="70" cy="70" r="70"></circle>
+                        <circle cx="70" cy="70" r="70" id="mm"></circle>
+                    </svg>
+                    <div id="minutes">00</div>
+                </div>
+                <div class="circle" style="--color: #04fc43">
+                    <div class="dots s_dot"></div>
+                    <svg>
+                        <circle cx="70" cy="70" r="70"></circle>
+                        <circle cx="70" cy="70" r="70" id="ss"></circle>
+                    </svg>
+                    <div id="seconds">00</div>
+                </div>
+                <div class="ap">
+                    <div id="ampm">AM</div>
+                </div>
+
+            </div>
+
+        </div>
+        <div class="calculator">
+    <input type="text"  id="result" disabled>
+    <div class="buttons">
+        <button onclick="appendOperator('+')">+</button>
+        <button onclick="appendOperator('-')">−</button>
+        <button onclick="appendOperator('*')">×</button>
+        <button onclick="appendOperator('/')">÷</button>
+        <button onclick="appendNumber('1')">1</button>
+        <button onclick="appendNumber('2')">2</button>
+        <button onclick="appendNumber('3')">3</button>
+        <button onclick="appendNumber('4')">4</button>
+        <button onclick="appendNumber('5')">5</button>
+        <button onclick="appendNumber('6')">6</button>
+        <button onclick="appendNumber('7')">7</button>
+        <button onclick="appendNumber('8')">8</button>
+        <button onclick="appendNumber('9')">9</button>
+        <button onclick="appendNumber('0')">0</button>
+        <button onclick="appendNumber('.')">.</button>
+        <button onclick="deleteLastChar()" class="delete del">DEL</button>
+        <button onclick="clearResult()" class="clear">C</button>
+        <button onclick="calculateResult()" class="equal">=</button>
+    </div>
+</div>
+
+    </section>
+</body>
+
+</html>
